@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>JAA Login</title>
+
+<style>
+    body {
+        margin: 0;
+        background: #000;
+        font-family: 'Arial';
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        color: white;
+    }
+
+    /* Rahmen als Hintergrund */
+    .frame {
+        position: relative;
+        width: 350px;
+        padding: 40px;
+    }
+
+    .frame svg {
+        position: absolute;
+        top: 0; left: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+    }
+
+    /* Login-Box */
+    .box {
+        position: relative;
+        z-index: 2;
+        text-align: center;
+    }
+
+    .logo {
+        width: 180px;
+        margin-bottom: 20px;
+    }
+
+    input {
+        width: 90%;
+        padding: 10px;
+        margin: 8px 0;
+        border: none;
+        border-radius: 4px;
+        font-size: 15px;
+    }
+
+    button {
+        width: 95%;
+        padding: 12px;
+        margin-top: 10px;
+        border: none;
+        background: #b30000;
+        color: white;
+        font-size: 17px;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+
+</style>
+</head>
+
+<body>
+
+<div class="frame">
+
+    <!-- Art-Deco Rahmen (3. Muster) -->
+    <svg viewBox="0 0 100 150">
+        <rect x="5" y="5" width="90" height="140"
+              fill="none"
+              stroke="#d4af37"
+              stroke-width="2"
+              rx="2" />
+
+        <path d="M5 25 H20 M80 25 H95" stroke="#d4af37" stroke-width="2"/>
+        <path d="M5 125 H20 M80 125 H95" stroke="#d4af37" stroke-width="2"/>
+
+        <path d="M20 5 V20 M80 5 V20" stroke="#d4af37" stroke-width="2"/>
+        <path d="M20 145 V130 M80 145 V130" stroke="#d4af37" stroke-width="2"/>
+    </svg>
+
+    <div class="box">
+        <!-- JAA Logo -->
+        <img class="logo" src="https://raw.githubusercontent.com/user/JAA-Akten/main/logo.png">
+
+        <input id="vorname" placeholder="Vorname">
+        <input id="nachname" placeholder="Nachname">
+        <input id="passwort" type="password" placeholder="Passwort">
+
+        <button onclick="login()">Login</button>
+    </div>
+</div>
+
+<script>
+function login() {
+  const vor = document.getElementById("vorname").value.trim();
+  const nach = document.getElementById("nachname").value.trim();
+  const pass = document.getElementById("passwort").value.trim();
+
+  if (vor === "Stephan" &&
+      nach === "Oruzuki" &&
+      pass === "Zero_oruzuki02") {
+    window.location.href = "home.html";
+  } else {
+    alert("Zugang verweigert");
+  }
+}
+</script>
+
+</body>
+</html>
