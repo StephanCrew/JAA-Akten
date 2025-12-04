@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>JAA – Startseite</title>
+
+<style>
+    body {
+        margin: 0;
+        background: #000;
+        font-family: Arial;
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+
+    .container {
+        position: relative;
+        width: 90%;
+        max-width: 450px;
+        padding: 30px;
+        text-align: center;
+    }
+
+    /* Art-Deco Rahmen */
+    .container svg {
+        position: absolute;
+        top: 0; left: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+    }
+
+    .logo {
+        width: 180px;
+        margin: 10px auto 25px;
+    }
+
+    h1 {
+        font-size: 26px;
+        margin-bottom: 25px;
+        color: #e6d188;
+        font-weight: 300;
+        letter-spacing: 2px;
+    }
+
+    .btn {
+        display: block;
+        width: 85%;
+        margin: 12px auto;
+        padding: 14px;
+        background: #b30000;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        font-size: 18px;
+        font-weight: bold;
+        text-decoration: none;
+    }
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Rahmen -->
+    <svg viewBox="0 0 100 140">
+        <rect x="4" y="4" width="92" height="132"
+              fill="none" stroke="#d4af37" stroke-width="2" rx="2"/>
+
+        <path d="M4 25 H22 M78 25 H96" stroke="#d4af37" stroke-width="2"/>
+        <path d="M4 115 H22 M78 115 H96" stroke="#d4af37" stroke-width="2"/>
+
+        <path d="M22 4 V20 M78 4 V20" stroke="#d4af37" stroke-width="2"/>
+        <path d="M22 136 V120 M78 136 V120" stroke="#d4af37" stroke-width="2"/>
+    </svg>
+
+    <!-- Logo -->
+    <img class="logo" src="logo.png">
+
+    <h1>Willkommen im JAA-System</h1>
+
+    <a class="btn" href="akten.html">📁 Akten öffnen</a>
+    <a class="btn" href="suche.html">🔍 Suchen</a>
+    <a class="btn" href="neu.html">➕ Neue Akte hinzufügen</a>
+
+</div>
+
+</body>
+</html>
